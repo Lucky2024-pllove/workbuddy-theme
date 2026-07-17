@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "kungfu-panda",
+  "displayName": "功夫熊猫",
+  "description": "A serene jade-green dark theme with bamboo gold, inspired by the Dragon Warrior's zen temple.",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "kungfu-panda.webp",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "A serene jade-green dark theme with bamboo gold, inspired by the Dragon Warrior's zen temple.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#0F1A12",
+    "surface": "#15201A",
+    "raised": "#1C2822",
+    "input": "#18231C",
+    "text": "#E0F0E0",
+    "muted": "#78A080",
+    "accent": "#58C878",
+    "border": "#284830",
+    "focus": "#58C878",
+    "success": "#48D088",
+    "warning": "#E8C850",
+    "danger": "#E87070",
+    "terminalBackground": "#0F1A12",
+    "terminalForeground": "#E0F0E0",
+    "displayName": "功夫熊猫"
+  }
+}

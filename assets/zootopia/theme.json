@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "zootopia",
+  "displayName": "疯狂动物城",
+  "description": "A warm savanna light theme with orange and green accents, capturing Zootopia's vibrant city energy.",
+  "version": "0.1.0",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "zootopia.webp",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "A warm savanna light theme with orange and green accents, capturing Zootopia's vibrant city energy.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#FFF8F0",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#FFF9F3",
+    "text": "#2A2018",
+    "muted": "#8C7060",
+    "accent": "#F08840",
+    "border": "#F0E0D0",
+    "focus": "#F08840",
+    "success": "#4A9A3A",
+    "warning": "#D08820",
+    "danger": "#D85050",
+    "terminalBackground": "#FFF8F0",
+    "terminalForeground": "#2A2018",
+    "displayName": "疯狂动物城"
+  }
+}

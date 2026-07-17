@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>疯狂动物城 -- WorkBuddy design preview</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { background: #FFF8F0; font-size: 13px; color: #2A2018; font-family: "HarmonyOS Sans SC","PingFang SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .preview-label { position: fixed; z-index: 9; top: 10px; right: 14px; padding: 4px 10px; color: #8C7060; background: rgba(0,0,0,0.08); border-radius: 999px; font-size: 11px; }
+    #root { display: grid; grid-template-columns: 244px 1fr 230px; height: 100%; }
+    .sidebar { padding: 42px 12px 14px; background: #FFFFFF; border-right: 1px solid #F0E0D0; overflow: hidden; }
+    .brand { padding: 2px 8px 14px; color: #F08840; font-weight: 800; font-size: 14px; }
+    .nav { display: grid; gap: 3px; }
+    .nav button, .task { width: 100%; padding: 7px 10px; color: #2A2018; text-align: left; border: 0; border-radius: 7px; background: transparent; cursor: default; }
+    .nav button:hover, .task.active { color: #2A2018; background: rgba(0,0,0,0.05); }
+    .section { margin: 16px 8px 6px; color: #8C7060; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+    .task { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
+    .main { display: grid; grid-template-rows: 50px 1fr auto; min-width: 0; background: #FFFFFF; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 0 24px; border-bottom: 1px solid #F0E0D0; background: #FFFFFF; }
+    .stage { padding: 48px 10%;  }
+    .stage h2 { margin: 0 0 6px; font-size: 28px; font-weight: 800; color: #2A2018; }
+    .stage p { color: #8C7060; font-size: 14px; line-height: 1.5; }
+    .pills { display: flex; gap: 8px; margin: 22px 0 0; }
+    .pills button { padding: 7px 14px; border: 1px solid #F0E0D0; border-radius: 8px; background: rgba(0,0,0,0.02); color: #2A2018; cursor: default; }
+    .pills button:first-child { background: #F08840; color: #FFFFFF; border-color: #F08840; }
+    .composer-wrap { padding: 0 8% 22px; }
+    .composer { min-height: 98px; padding: 15px; border: 1px solid #F0E0D0; border-radius: 12px; background: #FFF9F3; box-shadow: 0 10px 28px rgba(0,0,0,0.06); }
+    .composer-row { display: flex; justify-content: space-between; margin-top: 32px; color: #8C7060; font-size: 12px; }
+    .send { display: inline-grid; width: 30px; height: 30px; place-items: center; color: #FFFFFF; border-radius: 50%; background: #F08840; }
+    .panel { padding: 46px 10px 14px; background: #FFFFFF; border-left: 1px solid #F0E0D0; }
+    .panel-title { padding: 10px 8px; color: #F08840; font-weight: 750; font-size: 12px; border-bottom: 3px solid #F08840; margin-bottom: 6px; }
+    .file { padding: 6px 8px; color: #8C7060; font-size: 12px; }
+    @media (max-width: 1100px) { #root { grid-template-columns: 210px 1fr; } .panel { display:none; } }
+  </style>
+</head>
+<body data-workbuddy-theme="zootopia" data-workbuddy-theme-version="0.1.0">
+  <div class="preview-label">DESIGN PREVIEW</div>
+  <div id="root">
+    <aside class="sidebar"><div class="brand">WorkBuddy v5.2.6</div><nav class="nav"><button>New Task</button><button>Assistant</button><button>Projects</button><button>Experts & Skills</button><button>Automation</button></nav><div class="section">Tasks</div><button class="task active">疯狂动物城 Theme</button><button class="task">Design Review</button><div class="section">Spaces</div><button class="task">workbuddy-theme</button><button class="task">Skins</button></aside>
+    <main class="main"><header class="topbar"><strong>WorkBuddy</strong><span style="color:#8C7060">Search  Share  History</span></header><section class="stage"><h2>疯狂动物城</h2><p>zootopia -- light theme skin</p><div class="pills"><button>Code</button><button>Design</button><button>Write</button></div></section><div class="composer-wrap"><div class="composer"><span style="color:#8C7060">Ask anything or type / for commands...</span><div class="composer-row"><span>Default</span><span>Auto <span class="send">Go</span></span></div></div></div></main>
+    <aside class="panel"><div class="panel-title">Workspace Files</div><div class="file">theme.json</div><div class="file">theme.css</div><div class="file">preview.html</div></aside>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "frozen",
+  "displayName": "冰雪奇缘",
+  "description": "An ice palace light theme inspired by Elsa and Anna. Crystal whites, frost blues, and snowy elegance.",
+  "version": "0.1.0",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "frozen.webp",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "An ice palace light theme inspired by Elsa and Anna. Crystal whites, frost blues, and snowy elegance.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#F4F8FC",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#F6F9FD",
+    "text": "#162038",
+    "muted": "#6E8AAA",
+    "accent": "#4AA8E0",
+    "border": "#D4E4F4",
+    "focus": "#4AA8E0",
+    "success": "#1E8A5A",
+    "warning": "#B5780A",
+    "danger": "#D14860",
+    "terminalBackground": "#F4F8FC",
+    "terminalForeground": "#162038",
+    "displayName": "冰雪奇缘"
+  }
+}

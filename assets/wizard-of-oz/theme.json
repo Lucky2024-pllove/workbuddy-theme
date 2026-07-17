@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "wizard-of-oz",
+  "displayName": "绿野仙踪",
+  "description": "A magical light theme with emerald green and golden yellow, inspired by Dorothy's journey to the Emerald City along the yellow brick road.",
+  "version": "0.1.0",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "wizard-of-oz.webp",
+  "testedWorkBuddy": ["5.2.6"],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "The bright, hopeful palette of The Wizard of Oz pairs emerald green accents with warm golden undertones for a cheerful workspace.",
+    "allowedChanges": ["semantic colors", "surface materials", "borders", "shadows", "interaction states"],
+    "preserve": ["native geometry", "native controls", "native visibility", "native hit targets", "native routes", "user data"],
+    "verificationViewports": ["1440x900", "980x760"]
+  },
+  "palette": {
+    "canvas": "#FDFAF0",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#FEFCF4",
+    "text": "#2A2010",
+    "muted": "#8A7A58",
+    "accent": "#3AAA50",
+    "gold": "#D0A028",
+    "border": "#E8DDC8",
+    "focus": "#3AAA50",
+    "success": "#3AAA50",
+    "warning": "#D0A028",
+    "danger": "#C84848",
+    "terminalBackground": "#FDFAF0",
+    "terminalForeground": "#2A2010"
+  }
+}

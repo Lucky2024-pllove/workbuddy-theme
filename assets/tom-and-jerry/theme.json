@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "tom-and-jerry",
+  "displayName": "猫和老鼠",
+  "description": "A playful warm light theme with golden yellow and tomato red, evoking the classic cartoon's cheerful palette.",
+  "version": "0.1.0",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "tom-and-jerry.webp",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "A playful warm light theme with golden yellow and tomato red, evoking the classic cartoon's cheerful palette.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#FFFCF5",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#FFFDF7",
+    "text": "#2A1A10",
+    "muted": "#8C7058",
+    "accent": "#E88830",
+    "border": "#F0E4D0",
+    "focus": "#E88830",
+    "success": "#3A9A5A",
+    "warning": "#D08820",
+    "danger": "#D84848",
+    "terminalBackground": "#FFFCF5",
+    "terminalForeground": "#2A1A10",
+    "displayName": "猫和老鼠"
+  }
+}

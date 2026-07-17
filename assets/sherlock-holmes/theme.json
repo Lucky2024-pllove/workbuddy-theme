@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "sherlock-holmes",
+  "displayName": "福尔摩斯",
+  "description": "A Victorian brown-and-gold dark theme with warm amber accents, inspired by 221B Baker Street.",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "sherlock-holmes.webp",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "balanced",
+    "backgroundScope": "workspace",
+    "modeReason": "A Victorian brown-and-gold dark theme with warm amber accents, inspired by 221B Baker Street.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#181210",
+    "surface": "#201812",
+    "raised": "#282018",
+    "input": "#221A14",
+    "text": "#F0E8D8",
+    "muted": "#A89880",
+    "accent": "#D09840",
+    "border": "#383020",
+    "focus": "#D09840",
+    "success": "#50C088",
+    "warning": "#E8C048",
+    "danger": "#E86860",
+    "terminalBackground": "#181210",
+    "terminalForeground": "#F0E8D8",
+    "displayName": "福尔摩斯"
+  }
+}

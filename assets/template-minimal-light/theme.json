@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "template-minimal-light",
+  "displayName": "极简白",
+  "description": "A clean, distraction-free light theme with subtle gray accents.",
+  "version": "1.0.0",
+  "mode": "light",
+  "css": "theme.css",
+  "testedWorkBuddy": [
+    "5.2.6"
+  ],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "minimal",
+    "backgroundScope": "workspace",
+    "modeReason": "A clean, distraction-free light theme with subtle gray accents.",
+    "allowedChanges": [
+      "semantic colors",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#FAFBFC",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#F7F8FA",
+    "text": "#1A1D2E",
+    "muted": "#68708C",
+    "accent": "#3B5CCC",
+    "border": "#E2E5EE",
+    "focus": "#3B5CCC",
+    "success": "#1E8A5A",
+    "warning": "#B5780A",
+    "danger": "#D14352",
+    "terminalBackground": "#FAFBFC",
+    "terminalForeground": "#1A1D2E"
+  }
+}
